@@ -111,10 +111,6 @@ This short guide shows the simplest ways to run, play with, and lightly customiz
 
 1. Run the app (already built)
    - From the project folder:
-     ```bash
-     cd /home/nicho/Scrivania/Lite2D/build
-     ./lite2d
-     ```
    - Or double-click the `lite2d` executable in your file manager (Linux) after building.
 
 2. Play
